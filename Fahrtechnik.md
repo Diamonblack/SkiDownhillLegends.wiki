@@ -12,7 +12,7 @@ Im [Fahrmodell](https://github.com/Diamonblack/SkiDownhillLegends/blob/main/Sour
 
 ### Messfahrt vom 19. Dezember 2026
 
-Stelvio `geo1`, Replayformat `SC8`, Standardsetup, Sonne. Der [Testfahrer](https://github.com/Diamonblack/SkiDownhillLegends/blob/main/Tools/LineChecks.h) trifft alle 100 Millisekunden eine Lenkentscheidung. Jede gezeigte Variante passierte alle 40 Tore ohne Torfehler oder Sturz.
+[Getesteter Quellstand 9d435e7](https://github.com/Diamonblack/SkiDownhillLegends/tree/9d435e7e705f9b98fb07114ce573e32fabddd9e9) · Stelvio `geo1`, Replayformat `SC8`, Standardsetup, Sonne. Der [Testfahrer](https://github.com/Diamonblack/SkiDownhillLegends/blob/main/Tools/LineChecks.h) trifft alle 100 Millisekunden eine Lenkentscheidung. Jede gezeigte Variante passierte alle 40 Tore ohne Torfehler oder Sturz.
 
 | Variante | Zielzeit | Zeit in der Luft | Kleinster Abstand zum Torrand |
 | --- | ---: | ---: | ---: |

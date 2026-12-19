@@ -19,7 +19,7 @@ Das Skript liest [Rennfokus.json](https://github.com/Diamonblack/SkiDownhillLege
 | `Stelvio-geo1-turns-sc8.csv` | Torvergleich mit Geschwindigkeit und Zeitverlust über die Folgetore |
 | `Stelvio-geo1-cut-press-sc8.run` | Eingabefolge der direkten Fahrt mit abgestimmtem Drücken |
 
-Beim Test vom 19. Dezember 2026 blieben für dieselben Eingabefolgen Schrittzahl, Aufzeichnung und Zielzeit bei **30, 60, 90, 120, 144 und 240 FPS** identisch, auch mit einer simulierten Unterbrechung von 370 ms. Das prüft die Verarbeitung vorgegebener Eingaben. Die Verzögerung von Tastatur, Monitor und Darstellung muss im Spiel getrennt gemessen werden.
+Beim Test vom 19. Dezember 2026 blieben für dieselben Eingabefolgen Schrittzahl, Aufzeichnung und Zielzeit bei **30, 60, 90, 120, 144 und 240 FPS** identisch, auch mit einer simulierten Unterbrechung von 370 ms. Das prüft die Verarbeitung vorgegebener Eingaben. Ein [zweiter Test](https://github.com/Diamonblack/SkiDownhillLegends/blob/9d435e7e705f9b98fb07114ce573e32fabddd9e9/Tools/InputChecks.h) verteilte **1.578 zeitgestempelte Eingabeereignisse** auf Bilder bei 60, 144 und 240 FPS. Auch mit der Unterbrechung erzeugten alle sechs Varianten dieselbe Aufzeichnung und Zielzeit. Die Verzögerung von Tastatur, Monitor und Darstellung muss im Spiel getrennt gemessen werden.
 
 Für die Technikfahrt mit Unreal Engine 5.9 nach dem Physiktest den Installationspfad anpassen und ausführen.
 

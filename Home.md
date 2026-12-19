@@ -19,6 +19,6 @@ Das Spiel ist aus der Freude an den gemeinsamen Zeitenjagden in *Ski Challenge* 
 
 Wir orientieren uns am [FIS-Weltcupkalender](https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&categorycode=WC&disciplinecode=DH). Pro Rennwoche steht eine Abfahrt im Mittelpunkt. Gelände, Blickachsen und Rennatmosphäre sollen im Spiel wiedererkennbar sein. Für die Fahrdynamik vergleichen wir einzelne Kurven, Sprünge, Geschwindigkeiten und Zwischenzeiten mit dem realen Rennen.
 
-Dieses Wiki beschreibt den **Entwicklungsstand auf main**. Für eine heruntergeladene Version gelten die jeweiligen [Versionshinweise](https://github.com/Diamonblack/SkiDownhillLegends/releases). Die Vorschau kann weniger Funktionen enthalten.
+Die folgenden Messungen und Anleitungen beziehen sich auf den [Entwicklungsstand vom 19. Dezember 2026](https://github.com/Diamonblack/SkiDownhillLegends/tree/9d435e7e705f9b98fb07114ce573e32fabddd9e9). Für eine heruntergeladene Version gelten die jeweiligen [Versionshinweise](https://github.com/Diamonblack/SkiDownhillLegends/releases). Die Vorschau kann weniger Funktionen enthalten.
 
 [Quellcode](https://github.com/Diamonblack/SkiDownhillLegends) · [Fehler melden](https://github.com/Diamonblack/SkiDownhillLegends/issues/new/choose) · [Lizenz](https://github.com/Diamonblack/SkiDownhillLegends/blob/main/LICENSE.md) · [Quellen und Material](https://github.com/Diamonblack/SkiDownhillLegends/blob/main/NOTICE.md)
