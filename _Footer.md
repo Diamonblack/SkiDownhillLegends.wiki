@@ -1,0 +1,1 @@
+[Wiki-Start](Home) · [Ski Downhill Legends auf GitHub](https://github.com/Diamonblack/SkiDownhillLegends) · [Projektlizenz](https://github.com/Diamonblack/SkiDownhillLegends/blob/main/LICENSE.md) · [Quellen und Material](https://github.com/Diamonblack/SkiDownhillLegends/blob/main/NOTICE.md)
